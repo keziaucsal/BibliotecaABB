@@ -10,7 +10,7 @@ public class ArvoreBinaria {
         raiz = inserirRec(raiz, livro);
     }
 
-    private No inserirRec(No atual, Livro livro) {
+        private No inserirRec(No atual, Livro livro) {
 
         if (atual == null) {
             return new No(livro);
